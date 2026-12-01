@@ -1,0 +1,21 @@
+transaction_id,customer_id,amount,currency,transaction_type,status,merchant_category,timestamp,region
+TXN001,CUST001,150.00,USD,purchase,completed,retail,2024-01-15 10:30:00,NA
+TXN002,CUST002,2500.50,EUR,transfer,completed,banking,2024-01-15 11:00:00,EU
+TXN003,CUST003,75.25,USD,purchase,completed,food,2024-01-15 12:15:00,NA
+TXN004,CUST001,10000.00,USD,transfer,pending,investment,2024-01-15 14:00:00,NA
+TXN005,CUST004,50.00,GBP,purchase,completed,retail,2024-01-16 09:00:00,EU
+TXN006,CUST002,320.00,EUR,purchase,failed,travel,2024-01-16 10:30:00,EU
+TXN007,CUST005,8500.00,USD,transfer,completed,investment,2024-01-16 11:45:00,APAC
+TXN008,CUST003,45.50,USD,purchase,completed,food,2024-01-16 13:00:00,NA
+TXN009,CUST006,200.00,USD,refund,completed,retail,2024-01-17 08:00:00,NA
+TXN010,CUST001,500.00,USD,purchase,completed,travel,2024-01-17 09:30:00,NA
+TXN011,CUST007,1250.00,EUR,transfer,completed,banking,2024-01-17 10:00:00,EU
+TXN012,CUST004,30.00,GBP,purchase,failed,food,2024-01-17 12:00:00,EU
+TXN013,CUST008,9999.99,USD,purchase,completed,electronics,2024-01-18 14:00:00,NA
+TXN014,CUST005,450.00,USD,transfer,pending,banking,2024-01-18 15:30:00,APAC
+TXN015,CUST009,175.00,EUR,purchase,completed,retail,2024-01-18 16:00:00,EU
+TXN016,CUST002,8000.00,EUR,transfer,completed,investment,2024-01-19 09:00:00,EU
+TXN017,CUST010,25.00,USD,purchase,completed,food,2024-01-19 11:00:00,NA
+TXN018,CUST003,600.00,USD,transfer,completed,banking,2024-01-19 13:30:00,NA
+TXN019,CUST011,3200.00,GBP,purchase,completed,electronics,2024-01-19 15:00:00,EU
+TXN020,CUST001,150.00,USD,refund,completed,retail,2024-01-20 10:00:00,NA
